@@ -43,6 +43,7 @@ public class SecurityConfig {
                 // Public endpoints
                 .requestMatchers(
                     "/api/auth/**",
+                    "/api/auth/otp/**",
                     "/h2-console/**",
                     "/actuator/health"
                 ).permitAll()
