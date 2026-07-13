@@ -1,0 +1,12 @@
+target/
+.mvn/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.env
+application-mysql.properties
+.idea/
+*.iml
+.DS_Store
